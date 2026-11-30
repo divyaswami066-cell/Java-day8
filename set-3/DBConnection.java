@@ -10,7 +10,7 @@ public class DBConnection {
 
         String url = "jdbc:mysql://localhost:3306/store_db";
         String username = "root";
-        String password = "your_password";
+        String password = "MySQL123";
 
         return DriverManager.getConnection(
                 url, username, password);
